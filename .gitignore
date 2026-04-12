@@ -1,0 +1,31 @@
+# Simulation outputs
+*.log
+*.bin
+*.elf
+*.fsdb
+*.daidir/
+csrc/
+simv
+verdiLog/
+ucli.key
+novas.conf
+novas.rc
+*.hex
+*.vcs
+*.vdb/
+*.fsdb.mrg
+*.fsdb.vcd
+*.fsdb.vst
+
+# Python cache
+__pycache__/
+.ruff_cache/
+
+# Backup files
+bak/
+*.bak
+*.tmp
+settings.json.tmp
+
+# OS files
+.DS_Store
